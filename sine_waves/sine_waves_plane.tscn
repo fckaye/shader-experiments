@@ -5,13 +5,14 @@
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_28fbp"]
 render_priority = 0
 shader = ExtResource("1_2ma71")
-shader_parameter/animation_speed = Vector2(0, 0)
 shader_parameter/bumpiness = Vector2(1, 1)
 shader_parameter/displacement = 0.2
 shader_parameter/base_frequency = Vector2(2, 2)
 shader_parameter/octaves = 3
-shader_parameter/lacunarity = 1.40000000596048
-shader_parameter/persistence = 0.30000000447036
+shader_parameter/lacunarity = 1.80000001192096
+shader_parameter/persistence = 0.20000000298024
+shader_parameter/base_animation = Vector2(0.1, 0.2)
+shader_parameter/temporal_lacunarity = Vector2(1.5, 1.25)
 shader_parameter/adaptive_fractal_scale = false
 shader_parameter/function = 3
 shader_parameter/colors_per_vertex = false
